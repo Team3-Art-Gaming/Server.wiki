@@ -9,3 +9,7 @@
 <h1> Database Dependencies </h1>
 
 <p> Our database application communication will be dependent on drivers available for the database our team chooses. Our Nodejs script will have some npm packets that some of our functions in our script will require, such as some packets that will be needed to access admin properties of our database of choice.   </p>
+
+<h1> Database Example </h1>
+
+<img src = "https://i.imgur.com/luEReRE.png">
